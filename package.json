@@ -1,0 +1,7 @@
+{
+  "name": "@getkizo/kizo-grocery",
+  "version": "0.0.1",
+  "description": "Kizo sector for grocery, convenience, and specialty food",
+  "private": true,
+  "workspaces": ["apps/*", "modules/*", "packages/*", "adapters/*"]
+}
